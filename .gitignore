@@ -1,0 +1,12 @@
+# sources fetched for reading are kept outside the repo (no redistribution licence)
+*.pdf
+src-cache/
+# Lean / Lake build outputs
+.lake/
+*.olean
+*.ilean
+# Python
+__pycache__/
+# loop control files
+.idle-loop-on
+.idle-loop-status

@@ -1,0 +1,17 @@
+The prose registers of this repository are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+
+  https://creativecommons.org/licenses/by/4.0/
+  full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Scope: every Markdown file in the repository (README.md, METHOD.md, SESSION.md,
+PAPER.md, CLAIMS.md, PRICES.md, FAILURES.md, LEADS.md, and any later register).
+
+Everything else (the scripts in tools/ and forensics/, any Lean sources and build
+files) is licensed under the Apache License, Version 2.0 (LICENSE).
+
+The paper this project reads (Li and Liu, 2026) is not part of the repository and
+is not covered by either licence.
+
+Attribution: "goldbach-overlay, by Joop and the Claude instances that ran it",
+with a link to the repository.
